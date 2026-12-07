@@ -381,7 +381,7 @@ var repliche = [{
     "order":3,
     "show":["I Tre Porcellini & il Lupo Cattivo","incantalibri/Locandina_A3_Incantalibri_1.jpg","incantalibri/Loc_Porc_3.jpg","libri","/IncantalibriPrimo.html","<a href='/Spettacoli.html#incantalibri'>Gli Incantalibri</a>"],
     "data":"2026-12-07",
-    "meet":["7 dicembre 2026","17.00","Villa Nogarola"], 
+    "meet":["7 dicembre 2026","16.30","Villa Nogarola"], 
     "adress":["via Castello, 26","Castel d'Azzano (VR)"],
     "status": ["debutto d-none","cancellato d-none","nonspostato","nonspostato","pioggia d-none","nonriservato","nonriservato"],  
     "google":["<iframe src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11215.076976107022!2d10.934642554946663!3d45.353470187152794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477f60273cb807ef%3A0xf41b3531ceb8f56!2sVilla%20Nogarola%2C%2037060%20Beccacivetta-azzano%20VR!5e0!3m2!1sit!2sit!4v1729007510907!5m2!1sit!2sit'"],
